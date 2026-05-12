@@ -1,0 +1,6 @@
+name: ignore_at_others
+display_name: ignore_at_others
+desc: 独立的群聊@他人消息过滤插件，避免机器人插入别人之间的对话
+version: v1.0.0
+author: JMGYG
+repo: ""
